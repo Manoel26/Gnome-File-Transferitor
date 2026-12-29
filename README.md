@@ -10,12 +10,19 @@ a rede 172.16.42.1 do gadget intacta.
 
 ## Interface
 
-Uma janela com um status e um switch:
+Janela com barra de título (fechar, maximizar, minimizar) e dois switches:
 
-- **File transfer off** — "Your folders on the computer, over the cable"
-- **File transfer on** — "The computer sees your folders. Plug the cable into a computer."
+- **File transfer** — o switch em si:
+  - **File transfer off** — "Your folders on the computer, over the cable"
+  - **File transfer on** — "The computer sees your folders. Plug the cable into a computer."
+- **Quick Settings** — coloca o mesmo switch como tile nas **Configurações
+  Rápidas** do GNOME (menu de notificação), para ativar a função sem abrir
+  o aplicativo. Na primeira vez é preciso reiniciar a sessão: o shell só
+  descobre a extensão ao iniciar (a linha avisa quando for o caso).
 
 Erros (sudo, script ausente, bind falhando) aparecem numa banner no topo.
+O estado dos dois switches é relido a cada 2s, então mudanças feitas pelo
+pShell, pelo tile ou por aqui aparecem em todos.
 
 ## Como funciona
 
